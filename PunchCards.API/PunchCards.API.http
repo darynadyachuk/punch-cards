@@ -1,0 +1,6 @@
+@PunchCards.API_HostAddress = http://localhost:5003
+
+GET {{PunchCards.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
